@@ -64,4 +64,4 @@ end
 
 gem "react_on_rails", "= 16.1"
 
-gem "shakapacker", "= 8.4"
+gem "shakapacker", "= 9.0.0.beta.0"
