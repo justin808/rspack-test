@@ -63,3 +63,5 @@ group :test do
 end
 
 gem "react_on_rails", "= 16.1"
+
+gem "shakapacker", "= 8.4"
